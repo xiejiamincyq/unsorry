@@ -4,37 +4,37 @@
 
 Verified output comes from active `library/index` records plus archived index records only after their active copy has been retired; append-only terminal-run telemetry comes from `proof-runs/`. Rates cover only logged runs and never guess historical failures from Git history. Timing is contributor-reported local proof plus verification time.
 
-**4755 verified proofs · 4446 attributed · 309 historical/unknown · 399 logged terminal runs.**
+**4757 verified proofs · 4448 attributed · 309 historical/unknown · 413 logged terminal runs.**
 
 ## Efficiency Baseline
 
 | Metric | Value |
 |--------|------:|
-| Successful terminal runs | 26 |
+| Successful terminal runs | 40 |
 | Failed terminal runs | 373 |
 | Decomposed after failure | 35 |
 | Failed without decomposition | 338 |
-| Run success rate | 6.5% |
-| Provider attempts | 530 |
-| Failed attempts | 504 |
-| Attempt yield | 4.9% |
-| Recorded run time | 119h 18m |
-| Median / p90 run time | 8m 50s / 32m 11s |
-| Verified successes per recorded hour | 0.22 |
-| Proofs with run telemetry | 26 (0.5%) |
+| Run success rate | 9.7% |
+| Provider attempts | 550 |
+| Failed attempts | 510 |
+| Attempt yield | 7.3% |
+| Recorded run time | 120h 42m |
+| Median / p90 run time | 8m 33s / 32m 8s |
+| Verified successes per recorded hour | 0.33 |
+| Proofs with run telemetry | 40 (0.8%) |
 
 ## Work Queue
 
-**5026 goals · 4747 archived · 16 blocked · 2 flagged · 228 open · 24 proved · 9 translated.**
+**5026 goals · 4747 archived · 16 blocked · 2 flagged · 214 open · 38 proved · 9 translated.**
 
 ## Efficiency by Difficulty
 
 | Difficulty | Runs | Successes | Run success | Failed attempts | Median time |
 |-----------:|-----:|----------:|------------:|----------------:|------------:|
-| 1 | 174 | 15 | 8.6% | 233 | 8m 56s |
+| 1 | 176 | 17 | 9.7% | 239 | 9m 5s |
 | 2 | 109 | 1 | 0.9% | 125 | 6m 54s |
 | 3 | 67 | 3 | 4.5% | 73 | 9m 24s |
-| 4 | 47 | 7 | 14.9% | 71 | 19m 4s |
+| 4 | 59 | 19 | 32.2% | 71 | 12m 58s |
 | 5 | 2 | 0 | 0.0% | 2 | 31m 25s |
 
 ## Unresolved Effort
@@ -66,13 +66,15 @@ Rank uses Score (difficulty points + dispatch credit). Explicit `solver≜...` p
 | 6 | [@adam91holt](https://github.com/adam91holt) | 19 | 19 | 0 | 56 | 0.0% | 46 | 0.0 | 5075 |
 | 7 | [@binto](https://github.com/binto) | 9 | 0 | 9 | 0 | — | 19 | 0.0 | 2125 |
 | 8 | [@Rauxon](https://github.com/Rauxon) | 2 | 2 | 0 | 16 | 12.5% | 2 | 0.0 | 250 |
-| 9 | [@yarcles](https://github.com/yarcles) | 1 | 1 | 0 | 0 | — | 1 | 0.0 | 125 |
+| 9 | [@inov8ru](https://github.com/inov8ru) | 1 | 1 | 0 | 1 | 100.0% | 1 | 0.0 | 125 |
+| 10 | [@xiejiamincyq](https://github.com/xiejiamincyq) | 1 | 1 | 0 | 1 | 100.0% | 1 | 0.0 | 125 |
+| 11 | [@yarcles](https://github.com/yarcles) | 1 | 1 | 0 | 0 | — | 1 | 0.0 | 125 |
 
 ## Attribution Notes
 
-**4446 explicit solver credits · 308 inferred git credits · 1 uncredited proof records.**
+**4448 explicit solver credits · 308 inferred git credits · 1 uncredited proof records.**
 
-Git add-author attribution covers 4750 of 4755 proof index files. It is used only where explicit `solver≜` provenance is missing.
+Git add-author attribution covers 4750 of 4757 proof index files. It is used only where explicit `solver≜` provenance is missing.
 
 ## Providers and Models
 
@@ -86,11 +88,14 @@ Git add-author attribution covers 4750 of 4755 proof index files. It is used onl
 | `codex / unknown` | 39 | 75 | 5.3% | 111 | 2 | 7m 35s | 0.35 |
 | `openai / leanstral-2603` | 21 | 201 | 0.0% | 205 | 1 | 6m 30s | 0.00 |
 | `gemini / gemini-3.1-pro-preview` | 7 | 2 | 0.0% | 6 | 1 | 10m 59s | 0.00 |
-| `claude / fable` | 5 | 11 | 81.8% | 7 | 1 | 4m 15s | 4.79 |
+| `claude / fable` | 5 | 15 | 86.7% | 7 | 2 | 3m 28s | 6.81 |
 | `manual / gpt-5.5` | 4 | 0 | — | 0 | 1 | — | — |
-| `claude / sonnet` | 1 | 0 | — | 0 | 1 | — | — |
+| `claude / sonnet` | 2 | 1 | 100.0% | 1 | 2 | 25m 35s | 2.35 |
+| `llamacpp / goedel-prover-v2-8b` | 1 | 1 | 100.0% | 5 | 1 | 25m 0s | 2.40 |
 | `claude / unknown` | 1 | 0 | — | 0 | 1 | — | — |
 | `openai / jackcloudman/Leanstral-2603-GGUF` | 0 | 47 | 0.0% | 47 | 1 | 31m 57s | 0.00 |
+| `codex / gpt-6-astra` | 0 | 4 | 100.0% | 0 | 1 | 59s | 51.99 |
+| `gemini / unknown` | 0 | 4 | 100.0% | 0 | 1 | 6m 0s | 8.74 |
 | `codex / gpt-5.3-codex-spark` | 0 | 1 | 0.0% | 3 | 1 | 1m 34s | 0.00 |
 | `openai / leanstral-2603-sovereign` | 0 | 1 | 0.0% | 1 | 1 | 1m 22s | 0.00 |
 
@@ -98,26 +103,26 @@ Git add-author attribution covers 4750 of 4755 proof index files. It is used onl
 
 | Ended (UTC) | Goal | Solver | Provider / model | Outcome | Attempts | Failed attempts | Time |
 |-------------|------|--------|------------------|---------|---------:|----------------:|-----:|
+| `2026-11-26T22:16:42Z` | `putnam-1962-b5-s1` | [@inov8ru](https://github.com/inov8ru) | `llamacpp / goedel-prover-v2-8b` | `proved` | 6 | 5 | 25m 0s |
+| `2026-11-23T03:17:48Z` | `brualdi-ch10-31` | [@mikeskim](https://github.com/mikeskim) | `gemini / unknown` | `proved` | 1 | 0 | 2m 29s |
+| `2026-11-23T03:15:16Z` | `brualdi-ch1-10` | [@mikeskim](https://github.com/mikeskim) | `gemini / unknown` | `proved` | 1 | 0 | 6m 53s |
+| `2026-11-23T03:08:19Z` | `brualdi-ch1-16` | [@mikeskim](https://github.com/mikeskim) | `gemini / unknown` | `proved` | 1 | 0 | 5m 7s |
+| `2026-11-23T03:03:09Z` | `brualdi-ch4-59` | [@mikeskim](https://github.com/mikeskim) | `gemini / unknown` | `proved` | 1 | 0 | 12m 58s |
+| `2026-11-23T02:54:57Z` | `brualdi-ch8-6` | [@mikeskim](https://github.com/mikeskim) | `codex / gpt-6-astra` | `proved` | 1 | 0 | 1m 2s |
+| `2026-11-23T02:53:53Z` | `brualdi-ch8-30` | [@mikeskim](https://github.com/mikeskim) | `codex / gpt-6-astra` | `proved` | 1 | 0 | 55s |
+| `2026-11-23T02:52:55Z` | `brualdi-ch4-9` | [@mikeskim](https://github.com/mikeskim) | `codex / gpt-6-astra` | `proved` | 1 | 0 | 1m 43s |
+| `2026-11-23T02:52:11Z` | `brualdi-ch5-9` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 21s |
+| `2026-11-23T02:51:47Z` | `brualdi-ch2-36` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 18s |
+| `2026-11-23T02:51:27Z` | `brualdi-ch6-21` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 38s |
+| `2026-11-23T02:51:10Z` | `brualdi-ch3-4` | [@mikeskim](https://github.com/mikeskim) | `codex / gpt-6-astra` | `proved` | 1 | 0 | 57s |
+| `2026-11-23T02:50:47Z` | `brualdi-ch11-5` | [@mikeskim](https://github.com/mikeskim) | `claude / fable` | `proved` | 1 | 0 | 34s |
+| `2026-11-01T01:41:16Z` | `putnam-1966-a6-s1` | [@xiejiamincyq](https://github.com/xiejiamincyq) | `claude / sonnet` | `proved` | 2 | 1 | 25m 35s |
 | `2026-07-29T21:11:11Z` | `aime-1990-p2` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 4m 25s |
 | `2026-07-29T21:06:15Z` | `aime-1988-p3` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `failed` | 3 | 3 | 8m 29s |
 | `2026-07-29T20:54:27Z` | `aime-1984-p5` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `failed` | 3 | 3 | 35m 15s |
 | `2026-07-29T06:48:20Z` | `amc12a-2008-p15` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 2 | 1 | 36m 19s |
 | `2026-07-29T05:20:23Z` | `amc12a-2003-p24` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 4m 6s |
 | `2026-07-29T02:09:26Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 4m 15s |
-| `2026-07-29T01:48:44Z` | `aime-1983-p9-s1` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 7m 13s |
-| `2026-07-28T00:40:39Z` | `aime-1983-p9-s1-s2` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 3m 28s |
-| `2026-07-28T00:36:45Z` | `aime-1983-p9-s1-s1` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 2m 14s |
-| `2026-07-28T00:34:05Z` | `aime-1983-p9-s3` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 3m 27s |
-| `2026-07-28T00:30:10Z` | `aime-1983-p9-s2` | [@cgbarlow](https://github.com/cgbarlow) | `claude / fable` | `proved` | 1 | 0 | 3m 28s |
-| `2026-07-01T09:41:45Z` | `aime-1983-p9-s1` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `decomposed` | 1 | 1 | 6m 24s |
-| `2026-07-01T04:15:42Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 1 | 1 | 24m 22s |
-| `2026-07-01T03:49:54Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 1 | 1 | 6m 13s |
-| `2026-07-01T03:42:17Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 1 | 1 | 16m 58s |
-| `2026-07-01T00:05:36Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 1 | 1 | 24m 53s |
-| `2026-06-30T20:55:38Z` | `aime-1983-p9` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `decomposed` | 2 | 2 | 16m 55s |
-| `2026-06-30T20:49:59Z` | `algebra-2complexrootspoly-xsqp49eqxp7itxpn7i` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 3 | 3 | 14m 0s |
-| `2026-06-26T17:49:32Z` | `putnam-1969-b4` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 3 | 3 | 1h 32m |
-| `2026-06-26T16:04:04Z` | `putnam-1969-b3` | [@cgbarlow](https://github.com/cgbarlow) | `claude / opus` | `failed` | 1 | 1 | 20m 56s |
 
 ## Interpretation
 
